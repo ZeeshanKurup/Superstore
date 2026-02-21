@@ -1,0 +1,16 @@
+Employee_ID,Order_Date,City,Category,Quantity,Unit_Price,Monthly_Salary,Stock_Count,Customer_Age,Total_Sales
+EMP-101,2024-01-01,New York,Technology,2,999,"85,500","12,450",34,"1,998"
+EMP-102,2024-01-02,Los Angeles,Furniture,1,150,"42,000","5,600",28,150
+EMP-103,01/03/2024,Chicago,Office,5,10,"35,000","98,000",45,50
+EMP-104,2024-01-04,NEW YORK,Technology,1,25,"85,500","12,448",23,20
+EMP-105,2024-01-05,Houston,Furniture,3,NaN,"38,000","7,200",52,450
+EMP-106,2024-01-06,Chicago,Office,10,5,"35,000","97,990",19,50
+EMP-107,2024-01-07,Los Angeles,Technology,2,1200,"42,000","5,598",31,"2,400"
+EMP-108,2024-01-08,Houston,Furniture,1,500,"38,000","7,197",40,500
+EMP-109,2024-01-09,New York,Office,4,2,"85,500","15,000",29,8
+EMP-110,2024-01-10,Chicago,Technology,1,300,"35,000","12,400",37,300
+EMP-111,2024-01-11,L.A.,Furniture,2,45,"42,000","5,595",25,90
+EMP-112,2024-01-12,Houston,Office,6,3,"38,000","98,000",61,18
+EMP-113,2024-01-13,New York,Technology,1,50,"85,500","12,350",42,50
+EMP-114,2024-01-14,Chicago,Furniture,1,200,"35,000","5,590",33,200
+EMP-115,2024-01-15,New York,Office,3,4,"85,500","14,995",50,12
